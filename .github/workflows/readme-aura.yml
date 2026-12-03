@@ -1,0 +1,36 @@
+name: Generate animated profile
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.source.md'
+      - '.github/workflows/readme-aura.yml'
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animated-profile
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Render README components
+        uses: collectioneur/readme-aura@main
+        with:
+          source: README.source.md
+          output: README.md
+          assets_dir: .github/assets
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          github_user: girish-kumar-m
+          auto_commit: 'true'
+          commit_message: 'chore: refresh animated profile'
