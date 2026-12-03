@@ -356,10 +356,10 @@
 })()
 ```
 
-```aura width=120 height=44 link="https://github.com/girish-kumar-m" inline align=center
+```aura width=120 height=44 link="https://www.linkedin.com/in/girish-kumar-527171447/" inline align=center
 <SocialMediaButton
-  icon="https://cdn.simpleicons.org/github/ffffff"
-  text="GitHub"
+  icon="https://cdn.simpleicons.org/linkedin/ffffff"
+  text="LinkedIn"
   backgroundColor="#000000"
   width={120}
   height={44}
@@ -424,10 +424,10 @@
 />
 ```
 
-```aura width=130 height=44 link="https://github.com/girish-kumar-m?tab=repositories" inline align=center
+```aura width=130 height=44 link="mailto:girishm0429@gmail.com" inline align=center
 <SocialMediaButton
-  icon="https://cdn.simpleicons.org/githubactions/ffffff"
-  text="Projects"
+  icon="https://cdn.simpleicons.org/gmail/ffffff"
+  text="Gmail"
   backgroundColor="#000000"
   width={130}
   height={44}
