@@ -358,7 +358,7 @@
 
 ```aura width=120 height=44 link="https://www.linkedin.com/in/girish-kumar-527171447/" inline align=center
 <SocialMediaButton
-  icon="https://cdn.simpleicons.org/linkedin/ffffff"
+  icon="https://raw.githubusercontent.com/girish-kumar-m/girish-kumar-m/main/icons/linkedin.svg"
   text="LinkedIn"
   backgroundColor="#000000"
   width={120}
@@ -375,7 +375,7 @@
 
 ```aura width=138 height=44 link="https://wherewas.onrender.com/" inline align=center
 <SocialMediaButton
-  icon="https://cdn.simpleicons.org/openstreetmap/ffffff"
+  icon="https://raw.githubusercontent.com/girish-kumar-m/girish-kumar-m/main/icons/wherewas.svg"
   text="WhereWas"
   backgroundColor="#000000"
   width={138}
@@ -392,7 +392,7 @@
 
 ```aura width=130 height=44 link="https://github.com/girish-kumar-m/girish-code-lab" inline align=center
 <SocialMediaButton
-  icon="https://cdn.simpleicons.org/html5/ffffff"
+  icon="https://raw.githubusercontent.com/girish-kumar-m/girish-kumar-m/main/icons/codelab.svg"
   text="Code Lab"
   backgroundColor="#000000"
   width={130}
@@ -409,7 +409,7 @@
 
 ```aura width=110 height=44 link="https://github.com/girish-kumar-m/kcet-the-final-call" inline align=center
 <SocialMediaButton
-  icon="https://cdn.simpleicons.org/vite/ffffff"
+  icon="https://raw.githubusercontent.com/girish-kumar-m/girish-kumar-m/main/icons/kcet.svg"
   text="KCET"
   backgroundColor="#000000"
   width={110}
@@ -426,7 +426,7 @@
 
 ```aura width=130 height=44 link="mailto:girishm0429@gmail.com" inline align=center
 <SocialMediaButton
-  icon="https://cdn.simpleicons.org/gmail/ffffff"
+  icon="https://raw.githubusercontent.com/girish-kumar-m/girish-kumar-m/main/icons/gmail.svg"
   text="Gmail"
   backgroundColor="#000000"
   width={130}
